@@ -1,0 +1,19 @@
+QT += core gui \
+    widgets
+greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
+greaterThan(QT_MAJOR_VERSION, 5): QT += core5compat
+
+TARGET      = battery
+TEMPLATE    = app
+DESTDIR     = $$PWD/../bin
+CONFIG      += warn_off \
+    qt
+
+SOURCES     += main.cpp
+SOURCES     += frmbattery.cpp
+SOURCES     += battery.cpp
+
+HEADERS     += frmbattery.h
+HEADERS     += battery.h
+
+FORMS       += frmbattery.ui

@@ -1,0 +1,24 @@
+# Qt 编译与构建产物
+build/
+*.pro.user
+*.pro.user.*
+*.o
+*.obj
+*.exe
+*.out
+*.log
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+Makefile
+Makefile.*
+*.mk
+
+# Qt Creator 配置文件
+.qtcreator/
+*.user
+*.autosave
+
+# 系统文件
+Thumbs.db
+.DS_Store
